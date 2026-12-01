@@ -1,0 +1,16 @@
+[project]
+name = "icon-assets-db"
+version = "0.1.0"
+description = "Validate icon assets and export SQLite databases and SQL dumps"
+requires-python = ">=3.10"
+dependencies = [
+    "pillow>=11.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
